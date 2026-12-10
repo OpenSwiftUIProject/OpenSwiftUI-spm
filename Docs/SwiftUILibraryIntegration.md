@@ -4,6 +4,27 @@ If you maintain a SwiftUI library and want it to build against either Apple's
 SwiftUI or OpenSwiftUI, expose the OpenSwiftUI integration as an opt-in package
 trait.
 
+## Community Library Workflow
+
+The `OpenSwiftUI` trait selects the OpenSwiftUI code and product dependency for
+builds that enable it. Each manifest applies its Swift tools version and minimum
+deployment targets to all trait configurations.
+
+1. Ask the library maintainers whether they want an upstream integration.
+   Explain the scope, any changes to package requirements, and who can maintain
+   OpenSwiftUI compatibility.
+2. Verify the default build with Apple's SwiftUI. In an OpenSwiftUI app, enable
+   the trait and test the library's main use case. Record both results.
+3. If the maintainers welcome upstream support, submit a focused PR with the
+   verification results.
+4. If the maintainers prefer a separate integration, maintain a small patch in
+   a fork and sync it with upstream. Document the fork URL, branch or release,
+   and how to enable the trait. Offer maintainers the fork link for their README
+   if needed.
+
+See the [SwiftUI Introspect fork](https://github.com/OpenSwiftUIProject/swiftui-introspect)
+for an example.
+
 ## Declare the Trait
 
 Package traits are available in SwiftPM starting with Swift 6.1 (SE-0450), so
