@@ -4,3 +4,7 @@
 Derived/
 build/
 .build
+
+## SwiftPM lockfiles
+/Package.resolved
+/Example/.package.resolved
