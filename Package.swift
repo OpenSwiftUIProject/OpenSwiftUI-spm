@@ -6,8 +6,8 @@ import PackageDescription
 
 // MARK: - Binary Targets
 
-/// XCFrameworks compiled from OpenSwiftUI 0.26.0.
-let openSwiftUIVersion = "0.26.0"
+/// XCFrameworks compiled from OpenSwiftUI 0.27.0.
+let openSwiftUIVersion = "0.27.0"
 let openSwiftUIReleaseBaseURL = "https://github.com/OpenSwiftUIProject/OpenSwiftUI/releases/download/\(openSwiftUIVersion)"
 let packageDirectory = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
 let localXCFrameworksDirectory = Context.environment["OPENSWIFTUI_LOCAL_XCFRAMEWORKS_PATH"].flatMap { path in
@@ -46,31 +46,31 @@ func openSwiftUIBinaryTarget(name: String, checksum: String) -> Target {
 
 let openSwiftUI = openSwiftUIBinaryTarget(
     name: "OpenSwiftUI",
-    checksum: "6ecf24ec13aa9ba4f9c3a2743511352e9203b3fdea94765e1410247ad3ed8c9a"
+    checksum: "58d61605430fcba4e8095bc49954bf1a50160e47f3f5abb2570e177f2d28dd7b"
 )
 let openSwiftUICore = openSwiftUIBinaryTarget(
     name: "OpenSwiftUICore",
-    checksum: "3861a30596194c506b53cc2b20f6804ea0dcf22b71635148fa3e967ca462fab4"
+    checksum: "b900c15fb4b4dfd2c4cdc54285ecb13c904bb34122255bd56b1d621cdca60c69"
 )
 let openAttributeGraphShims = openSwiftUIBinaryTarget(
     name: "OpenAttributeGraphShims",
-    checksum: "e5cd7ab25a53d7c6a25bf172160df84d5db272b320ebfadf9f8271ef6730cd96"
+    checksum: "7c423809af944033a88c8eaf55d4a33cd29e0d9883a66fdea459a46e9b75f431"
 )
 let openCoreGraphicsShims = openSwiftUIBinaryTarget(
     name: "OpenCoreGraphicsShims",
-    checksum: "b3929526d4c10a3b0d7f62739c60273e982e54ae9bce3ef2d61768b881c5ea98"
+    checksum: "3f5d9cb05d6df14adf70f7fbe813e6a4b106d10234d49a477e089714629b4550"
 )
 let openObservation = openSwiftUIBinaryTarget(
     name: "OpenObservation",
-    checksum: "6239c79df90ef29a243c363580f1e851455d0c6ba27b46f4d6ce5581ac5c527f"
+    checksum: "3292078a5964369c56cc8ca8c566ccc14f9dc730327640d28c083befa7ec0744"
 )
 let openQuartzCoreShims = openSwiftUIBinaryTarget(
     name: "OpenQuartzCoreShims",
-    checksum: "80f6cee1e18de67752628f2ce283d384e9c2e8191261301c1b1bbaf90c808f94"
+    checksum: "7e5dd23c0903a13caba25b948b76c170abe5388497f012c96d716dc06a8296ee"
 )
 let openRenderBoxShims = openSwiftUIBinaryTarget(
     name: "OpenRenderBoxShims",
-    checksum: "c3d68a5d48fdf2393cd5871cff51801596c4ac60eda5ea0cab27bd02086bc2d4"
+    checksum: "60283ab037ce8faa3cc31fe10552bb2f0fef1422761f909a345e06481f723497"
 )
 
 // MARK: - Host Macro Targets
